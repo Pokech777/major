@@ -1,0 +1,63 @@
+[
+  {
+    "name": "Model 3",
+    "body": "Седан",
+    "description": "У Model 3 отдельная крышка багажника. Маршрут и остановки для зарядки можно спланировать на центральном экране.",
+    "photo": "images/tesla.jpg",
+    "url": "https://www.tesla.com/model3"
+  },
+  {
+    "name": "Model Y",
+    "body": "Кроссовер",
+    "description": "Задняя дверь поднимается вместе со стеклом. Спинки задних сидений складываются, освобождая место для багажа.",
+    "photo": "images/model-y.jpg",
+    "url": "https://www.tesla.com/modely",
+    "credit": "© M 93",
+    "source": "https://commons.wikimedia.org/wiki/File:Tesla_Model_Y_Premium_%28Facelift%29_%E2%80%93_f_05052026.jpg",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+  },
+  {
+    "name": "Model S",
+    "body": "Лифтбек",
+    "description": "У Model S низкая крыша и большой багажный проём. Перед водителем расположен отдельный экран с приборами.",
+    "photo": "images/model-s.jpg",
+    "url": "https://www.tesla.com/models"
+  },
+  {
+    "name": "Model X",
+    "body": "Кроссовер",
+    "description": "Задние боковые двери складываются вверх. Через широкий проём пассажирам удобно садиться на задние ряды.",
+    "photo": "images/model-x.jpg",
+    "url": "https://www.tesla.com/modelx"
+  },
+  {
+    "name": "Cybertruck",
+    "body": "Пикап",
+    "description": "За кабиной расположена отдельная грузовая платформа. Угловатый кузов легко узнать по наружным панелям из нержавеющей стали.",
+    "photo": "images/cybertruck.jpg",
+    "url": "https://www.tesla.com/cybertruck",
+    "credit": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Tesla_Cybertruck_Foundation_Series%2C_front_left_%28Greenwich%29.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+  },
+  {
+    "name": "Roadster",
+    "body": "Спорткар",
+    "description": "Tesla представила проект второго поколения Roadster в 2017 году. У прототипа четыре места и съёмная стеклянная панель крыши.",
+    "photo": "images/roadster.jpg",
+    "url": "https://www.tesla.com/roadster",
+    "credit": "Editor928111",
+    "source": "https://commons.wikimedia.org/wiki/File:NextGenTeslaRoadster_%28cropped%29.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  {
+    "name": "Tesla Semi",
+    "body": "Седельный тягач",
+    "description": "Semi перевозит грузы с полуприцепом. На фотографии тягач везёт контейнер по территории порта.",
+    "photo": "images/semi.jpg",
+    "url": "https://www.tesla.com/semi"
+  }
+]

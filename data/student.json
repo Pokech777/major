@@ -1,0 +1,16 @@
+{
+  "name": "Папин Тимофей Денисович",
+  "group": "БМБ2507",
+  "email": "tdpapin@edu.hse.ru",
+  "photo": "images/student.jpg",
+  "works": [
+    {
+      "title": "Контрольная работа 1",
+      "url": "kr1/index.html"
+    },
+    {
+      "title": "Контрольная работа 2",
+      "url": "index.html"
+    }
+  ]
+}
